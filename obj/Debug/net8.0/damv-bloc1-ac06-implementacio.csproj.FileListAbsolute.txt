@@ -1,0 +1,14 @@
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\bin\Debug\net8.0\damv-bloc1-ac06-implementacio.exe
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\bin\Debug\net8.0\damv-bloc1-ac06-implementacio.deps.json
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\bin\Debug\net8.0\damv-bloc1-ac06-implementacio.runtimeconfig.json
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\bin\Debug\net8.0\damv-bloc1-ac06-implementacio.dll
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\bin\Debug\net8.0\damv-bloc1-ac06-implementacio.pdb
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.AssemblyInfoInputs.cache
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.AssemblyInfo.cs
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.csproj.CoreCompileInputs.cache
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.dll
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\refint\damv-bloc1-ac06-implementacio.dll
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.pdb
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\damv-bloc1-ac06-implementacio.genruntimeconfig.cache
+C:\Users\isard\source\repos\damv-bloc1-ac06-implementacio\damv-bloc1-ac06-implementacio\obj\Debug\net8.0\ref\damv-bloc1-ac06-implementacio.dll

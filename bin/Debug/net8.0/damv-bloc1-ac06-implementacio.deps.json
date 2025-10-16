@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "damv-bloc1-ac06-implementacio/1.0.0": {
+        "runtime": {
+          "damv-bloc1-ac06-implementacio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "damv-bloc1-ac06-implementacio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
