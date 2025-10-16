@@ -4,18 +4,15 @@ public class Program
 {
     public static void Main()
     {
-        const string MSG_INPUT_WIDTH = "Enter the width of the rectangle: ";
-        const string MSG_INPUT_HEIGHT = "Enter the height of the rectangle: ";
-        const string MSG_RESULT = "The area of the rectangle is: ";
-        float width = 0;
-        float height = 0;
-        float area;
+        const string MSG_INPUT = "Enter amount in euros: ";
+        const string MSG_RESULT = "Amount in dollars: ";
+        const float EXCHANGE_RATE = 1.12f;
+        float euros = 0;
+        float dollars = 0;
 
-        Console.WriteLine(MSG_INPUT_WIDTH);
-        width = float.Parse(Console.ReadLine());
-        Console.WriteLine(MSG_INPUT_HEIGHT);
-        height = float.Parse(Console.ReadLine());
-        area = width * height;
-        Console.WriteLine(MSG_RESULT + area);
+        Console.WriteLine(MSG_INPUT);
+        euros = float.Parse(Console.ReadLine());
+        dollars = euros * EXCHANGE_RATE;
+        Console.WriteLine(MSG_RESULT + dollars);
     }
 }
