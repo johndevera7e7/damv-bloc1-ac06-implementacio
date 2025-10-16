@@ -2,6 +2,7 @@
 
 public class Program
 {
+    // PRECONDITION: The user is prompted to input two integers.
     public static void Main()
     {
         const string MSG_INPUT1 = "Enter the first integer: ";
@@ -18,4 +19,5 @@ public class Program
         sum = num1 + num2;
         Console.WriteLine(MSG_RESULT + sum);
     }
+    //POSTCONDITION: 'sum' contains the sum of 'num1' and 'num2', and it is displayed.
 }
