@@ -4,14 +4,18 @@ public class Program
 {
     public static void Main()
     {
-        const string MSG_INPUT1 = "Enter temperature in Celsius: ";
-        const string MSG_RESULT = "Temperature in Kelvin ";
-        float celsius = 0;
-        float kelvin = 0;
+        const string MSG_INPUT_WIDTH = "Enter the width of the rectangle: ";
+        const string MSG_INPUT_HEIGHT = "Enter the height of the rectangle: ";
+        const string MSG_RESULT = "The area of the rectangle is: ";
+        float width = 0;
+        float height = 0;
+        float area;
 
-        Console.WriteLine(MSG_INPUT1);
-        celsius = float.Parse(Console.ReadLine());
-        kelvin = celsius + 273.15f;
-        Console.WriteLine(MSG_RESULT + kelvin);
+        Console.WriteLine(MSG_INPUT_WIDTH);
+        width = float.Parse(Console.ReadLine());
+        Console.WriteLine(MSG_INPUT_HEIGHT);
+        height = float.Parse(Console.ReadLine());
+        area = width * height;
+        Console.WriteLine(MSG_RESULT + area);
     }
 }
