@@ -2,6 +2,7 @@
 
 public class Program
 {
+    //PRECONDITION: The user is prompted to input the width and height of a rectangle.
     public static void Main()
     {
         const string MSG_INPUT_WIDTH = "Enter the width of the rectangle: ";
@@ -18,4 +19,6 @@ public class Program
         area = width * height;
         Console.WriteLine(MSG_RESULT + area);
     }
+    // POSTCONDITION: 'area' contains the product of 'width' and 'height', and it is displayed.
+
 }
