@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("damv-bloc1-ac06-implementacio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5210cc7d9b7ed84ec6cf0881ccbdd3dc37ba21be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+919671ab30cf4e6c8f93026042cde909c2d539ca")]
 [assembly: System.Reflection.AssemblyProductAttribute("damv-bloc1-ac06-implementacio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("damv-bloc1-ac06-implementacio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
