@@ -1,23 +1,45 @@
 ﻿using System;
+using System.Timers;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 public class Program
 {
-    // PRECONDITION: The user is prompted to input two integers.
+    // PRECONDITION: The user is prompted to input a value.
     public static void Main()
     {
-        const string MSG_INPUT1 = "Enter the first integer: ";
-        const string MSG_INPUT2 = "Enter the second integer: ";
-        const string MSG_RESULT = "The sum is: ";
-        int num1 = 0;
-        int num2 = 0;
-        int sum = 0;
+        const string MSG_INPUT = "Enter a value to check if it's a natural number:";
+        string MSG_RESULT;
+        int value;
+        bool isNatural;
+        bool isInteger;
 
-        Console.WriteLine(MSG_INPUT1);
-        num1 = int.Parse(Console.ReadLine());
-        Console.WriteLine(MSG_INPUT2);
-        num2 = int.Parse(Console.ReadLine());
-        sum = num1 + num2;
-        Console.WriteLine(MSG_RESULT + sum);
+        Console.WriteLine(MSG_INPUT);
+        isInteger = Int32.TryParse(Console.ReadLine(), out value);
+
+        if (isInteger)
+        {
+            isNatural = value >= 0;
+            if (isNatural)
+            {
+                isNatural = true;
+                MSG_RESULT = (value + " is a natural number.");
+            }
+            else
+            {
+                isNatural = false;
+                MSG_RESULT = (value + " is not a natural number.");
+            }
+
+        }
+        else
+        {
+            MSG_RESULT = ("El valor intoduït no és correcte.");
+
+        }
+        Console.WriteLine(MSG_RESULT);
+
+
+
     }
-    //POSTCONDITION: 'sum' contains the sum of 'num1' and 'num2', and it is displayed.
+    //POSTCONDITION: The program checks if the value is a natural number or not.
 }
